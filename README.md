@@ -87,11 +87,6 @@
   <a href="https://ahmad-saddam-juwardi.my.id"><img align="center" src="https://img.shields.io/badge/Website-a371f7?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
-</p>
-
-
 <div align="center">
   <img src="https://media1.tenor.com/m/LGh90oVzdOAAAAAC/kathlol-castorice.gif" alt="Bottom Line" width="100%" />
 </div>
