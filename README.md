@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Ahmad%20Saddam%20Juwardi&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Web%2C%20IoT%20%26%20Network%20Engineering&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Ahmad%20Saddam%20Juwardi&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Web%20-%20IoT%20-%20Network%20Engineering&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=Ahsaju107">
